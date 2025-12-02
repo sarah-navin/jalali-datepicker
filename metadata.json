@@ -1,0 +1,8 @@
+{
+  "name": "Jalali Datepicker",
+  "uuid": "jalali-datepicker@sarah",
+  "description": "Replace default date format with Jalali (Shamsi) date",
+  "version": 1.0,
+  "shell-version": 44,
+  "url": "https://github.com/sarah-navin/jalali-datepicker/"
+}
